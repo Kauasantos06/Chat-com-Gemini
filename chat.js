@@ -1,4 +1,4 @@
-const GEMINI_KEY = "AIzaSyA21Y7RuSiq8Q_Qk-ry-hp4uY_S_c3CZec";
+const GEMINI_KEY = ""; // Aqui vai a Chave API do Gemini que voce pode encontar no Google AI Studio
 // Modelo que vamos usar. O gemini-1.5-pro-latest é um dos mais recentes.
 const MODEL_NAME = "gemini-1.5-pro-latest"; 
 
